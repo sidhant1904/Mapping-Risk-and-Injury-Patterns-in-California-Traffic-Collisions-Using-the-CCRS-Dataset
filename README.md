@@ -1,0 +1,2 @@
+# Mapping-Risk-and-Injury-Patterns-in-California-Traffic-Collisions-Using-the-CCRS-Dataset
+This project uses data from the California Crash Reporting System (CCRS) to analyze how roadway, environmental, and human factors affect crash frequency and injury severity. The goal is to identify key risk patterns that support data driven traffic safety policies and promote safer, more equitable communities across California
